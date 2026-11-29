@@ -63,3 +63,8 @@ Created with dedication and a vision for a better coding experience.
   <b>SKETCHIDE PRO</b><br>
   <i>Build. Create. Explore.</i>
 </p>
+## 📱 Screenshots
+
+### Home Dashboard
+### Guest Registration
+### Welcome Screen
