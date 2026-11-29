@@ -66,5 +66,10 @@ Created with dedication and a vision for a better coding experience.
 ## 📱 Screenshots
 
 ### Home Dashboard
+![Home Dashboard](Screenshot_20261128_233914_SKETCHIDE%20PRO.jpg)
+
 ### Guest Registration
+![Guest Registration](Screenshot_20261128_233942_SKETCHIDE%20PRO.jpg)
+
 ### Welcome Screen
+![Welcome Screen](Screenshot_20261128_234015_SKETCHIDE%20PRO.jpg)
